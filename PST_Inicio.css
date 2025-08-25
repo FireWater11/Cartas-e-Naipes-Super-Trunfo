@@ -1,0 +1,520 @@
+body {
+    margin: 0;
+    font-family: 'Georgia', serif;
+}
+
+.cartas {
+    display: flex;
+    background: radial-gradient(circle at center, #064420 0%, #021f13 100%); 
+    /* estamos definindo um gradiente circular. que se espalha a partir do centro. sendo os % valores aonde iniciam/terminam e suas cores */
+    width: 100%;
+    height: 500px;
+}
+
+#carta-1 h1 {
+    position: absolute;
+    top: -1px;
+    left: 20px; /* so é usado quando tem position, define a partir do elemento pai, nesse caso carta-1 */
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-1 {
+    position: relative; /* deix1 um local reservada p ela, porém pode ser alterada por top, left etc. */
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 40px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+    perspective: 1000px; /* analogia: como se fosse a distancia do seu olho para uma caixa.*/
+}
+
+#carta-1-principal {
+    padding-top: 10px;
+}  
+
+#carta-1-sub {
+    padding-top: 65px;
+}
+
+/* nao remover nenhuma espeficiação de CARTA-X, buga o código*/
+#carta-1 .frente, #carta-1 .verso, #carta-2 .frente,
+#carta-2 .verso, #carta-3 .frente, #carta-3 .verso, #carta-4 .frente,
+#carta-4 .verso, #carta-5 .frente, #carta-5 .verso,
+#carta-6 .frente, #carta-6 .verso, #carta-7 .frente,
+#carta-7 .verso, #carta-8 .frente, #carta-8 .verso, 
+#carta-10 .frente, #carta-10 .verso, #carta-11 .frente, #carta-11 .verso {
+    transition: transform 0.3s; /* vai fazer uma transição (ex: rotacionar) de forma suave, durante 0.3s */
+    position: absolute; /* o elemento fica ali, e nao altera o posicionamento de outros elementos */
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden; /*ao passar o mouse em cima, esconde a parte da frente*/
+    border-radius: 6px;
+}
+
+
+#carta-1:hover .frente, #carta-2:hover .frente, #carta-3:hover .frente, #carta-4:hover .frente, #carta-5:hover .frente, 
+#carta-6:hover .frente, #carta-7:hover .frente, #carta-8:hover .frente, #carta-10:hover .frente, #carta-11:hover .frente {
+    transform: rotateY(180deg); /* gira 180 graus horizontalmente(y) */
+}
+
+#carta-1:hover .verso, #carta-2:hover .verso, #carta-3:hover .verso, #carta-4:hover .verso, #carta-5:hover .verso,
+#carta-6:hover .verso, #carta-7:hover .verso, #carta-8:hover .verso, #carta-10:hover .verso, #carta-11:hover .verso {
+    transform: rotateY(360deg); /* realiza a animaçao de mudar o lado de forma mais natural  */
+    background: url(Imagens/fundo_poker.avif);
+    width: 100%;
+    height: 100%;
+}
+
+
+#carta-2-sub {
+    padding-top: 65px;
+    padding-left: 10px;
+}
+
+#carta-2  {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-2 h1 {
+    position: absolute;
+    top: -3px;
+    left: 18px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-2-principal {
+    padding-left: 25px;
+    padding-top: 25px;
+}
+
+#carta-3 {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-3 h1 {
+    position: absolute;
+    top: -5px;
+    left: 20px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-3-principal {
+    padding-top: 25px;
+    padding-left: 20px;
+}  
+
+#carta-3-sub {
+    padding-top: 65px;
+    padding-left: 10px;
+}
+
+#carta-4 {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-4 h1 {
+    position: absolute;
+    top: -2px;
+    left: 15px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-4-principal {
+    padding-top: 15px;
+    padding-left: 15px;
+}  
+
+#carta-4-sub {
+    padding-top: 65px;
+    padding-left: 3px;
+}
+
+#carta-5 h1 {
+    position: absolute;
+    top: 0;
+    left: 14px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-5 {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-5-principal {
+    padding-top: 10px;
+}  
+
+#carta-5-sub {
+    padding-top: 65px;
+}
+
+#carta-6-sub {
+    padding-top: 65px;
+    padding-left: 10px;
+}   
+
+#carta-6  {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 40px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-6 h1 {
+    position: absolute;
+    top: -3px;
+    left: 15px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-6-principal {
+    padding-left: 25px;
+    padding-top: 25px;
+}
+
+#carta-7-sub {
+    padding-top: 65px;
+    padding-left: -5px;
+}   
+
+#carta-7  {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-7 h1 {
+    position: absolute;
+    top: -1px;
+    left: 15px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-7-principal {
+    padding-left: 0px;
+    padding-top: 25px;
+}
+
+#carta-8-sub {
+    padding-top: 65px;
+    padding-left: 3px;
+}
+
+#carta-8  {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-8 h1 {
+    position: absolute;
+    top: -3px;
+    left: 14px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-8-principal {
+    padding-left: 10px;
+    padding-top: 25px;
+}
+
+#carta-9  {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+    color: black;
+}
+
+#carta-9 h1 {
+    position: absolute;
+    top: -3px;
+    left: 14px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-9-principal {
+    padding-top: 50px;
+}
+
+#carta-10-sub {
+    padding-top: 65px;
+    padding-left: 3px;
+}
+
+#carta-10  {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-10 h1 {
+    position: absolute;
+    top: -3px;
+    left: 14px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-10-principal {
+    padding-top: 20px;
+    padding-left: 20px;
+}
+
+#carta-11-sub {
+    padding-top: 65px;
+    padding-left: 10px;
+}   
+
+#carta-11  {
+    position: relative;
+    border-radius: 10px;
+    border: 2px solid black;
+    margin-left: 20px;
+    font-size: 60px;
+    width: 240px;
+    height: 350px;
+    margin-top: 100px;
+    background-color: white;
+}
+
+#carta-11 h1 {
+    position: absolute;
+    top: -3px;
+    left: 12px; 
+    margin: 0;
+    font-size: 60px;
+    font-family: 'Playfair Display', serif;
+}
+
+#carta-11-principal {
+    padding-left: 25px;
+    padding-top: 10px;
+}
+
+#sobre-jogo {
+    margin: 0;
+}
+
+#titulo {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 140px;
+    margin-left: 200px;
+    margin-top: 100px;
+
+}
+
+
+#texto {
+    margin-left: 200px;
+    margin-top: 20px;
+    margin-right: 475px;
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#titulo:hover {
+    background: radial-gradient(circle at right top, black, red);
+    background-clip: text; /* preenche somente os textos com o fundo que foi definido. */
+    color: transparent; /* deixa a cor natural do texto, transparente, nesse caso a cor preta. */
+    width: 600px;
+}   
+
+#botao {
+    margin-top: 100px;
+    margin-left: 200px;
+    background-color: red;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 340px;
+    height: 60px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    border-color: red;
+}
+
+#botao:hover {
+    margin-top: 100px;
+    margin-left: 200px;
+    background-color: red;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 340px;
+    height: 60px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.8); 
+    /* os dois primeiros valores representam o deslocamento(vertical e/ou horizontal, o terceiro valor é o desfoque da sombra, 
+    valores dentro do () seriam da cor e transparencia. */
+}
+
+a {
+    text-decoration: none;
+}
+
+#titulo2 {
+    margin-left: 200px;
+    margin-top: 70px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 140px;
+}
+
+#titulo2:hover {
+    background: radial-gradient(circle at right top, black, blue);
+    background-clip: text; /* preenche somente os textos com o fundo que foi definido. */
+    color: transparent; /* deixa a cor natural do texto, transparente, nesse caso a cor preta. */
+    width: 700px;
+}
+
+
+#texto2 {
+    font-size: 25px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 200px;
+    margin-top: 60px;
+    margin-right: 475px;
+}
+
+#botao2 {
+    margin-top: 100px;
+    margin-left: 200px;
+    background-color: blue;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 340px;
+    height: 60px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    border-color: blue;
+    font-size: 20px;
+}
+
+#botao2:hover {
+    margin-top: 100px;
+    margin-left: 200px;
+    background-color: blue;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 340px;
+    height: 60px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.8); 
+    /* os dois primeiros valores representam o deslocamento(vertical e/ou horizontal, o terceiro valor é o desfoque da sombra, 
+    valores dentro do () seriam da cor e transparencia. */
+}
+
+#copy {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    margin-top: 75px;
+    /*animation: sla 0.8s ease-out; */
+}
+
+
+/* 500 linhas. */
+
+/*@keyframes sla {
+    from{
+        width: 100px;
+    }
+    to{
+        width: 10px;
+    }
+} 
+    */

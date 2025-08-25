@@ -1,0 +1,264 @@
+body {
+    margin: 0;
+    background: url(Imagens/papel-de-parede-adesivado-abstrato-fundo-branco.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+}
+
+ /*#carta-1, #carta-2, #carta-3, #carta-4, #carta-5, #carta-6, #carta7, #carta-8 {
+    border-radius: 10px;
+    border-color: black;
+    border: solid;
+}
+*/
+
+nav {
+    display: flex;
+    align-items: center; /* alinha logo e lista */
+    padding: 20px 50px; /* 20 cima baixo, 50 direita esquerda */
+}
+
+
+#img-logo {
+    height: 320px; 
+    margin-top: -10px;  
+    margin-left: 30px; 
+}
+
+
+#img-rx9070 {
+    height: 220px; 
+    margin-top: -10px;  
+    margin-left: 30px; 
+}
+
+#img-a750 {
+    height: 450px; 
+    margin-top: -140px;  
+    margin-left: 30px; 
+}
+
+img {
+    height: 320px; 
+    margin-top: -60px;  
+    margin-left: 30px; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit; /* mantem a cor do elemento normal */
+}
+
+#div-logo {
+   margin-top: 0;
+}
+
+#lista{
+    width: 100%;
+    display: flex; /* deixa um do lado do outro */
+    list-style: none; /* sem as bolinhas */
+    gap: 70px;
+    margin-left: 185px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 60px;
+    cursor: pointer; /* altera o cursor */
+}
+
+.item-lista:hover {
+    font-size: 100px;
+}
+
+#item1:hover {
+    background: radial-gradient(circle at center, green, #76B900);
+    background-clip: text;
+    color: transparent;
+}
+
+#item2:hover {
+    background: radial-gradient(circle at center, red, #ED1C24);
+    background-clip: text;
+    color: transparent;
+}
+
+#item3:hover {
+    background: radial-gradient(circle at center, blue, #0071C5);
+    background-clip: text;
+    color: transparent;
+}
+
+.cartas {
+    display: flex;
+    margin-right: 115px;
+    margin-bottom: 50px;
+    align-items: center;
+}
+
+#carta-1 {
+    border-radius: 10px;
+    border: 4px solid;
+    background-color: #76B900;
+    border-color: #76B900;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-2 {
+    border-radius: 10px;
+    border:  4px solid;
+    border-color: #76B900;
+    background-color: #76B900;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-3 {
+    border-radius: 10px;
+    border:  4px solid;
+    border-color: #76B900;
+    background-color: #76B900;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-4 {
+    border-radius: 10px;
+    border:  4px solid;
+    background-color: #ED1C24;
+    border-color: #ED1C24;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-5 {
+    border-radius: 10px;
+    border:  4px solid;
+    background-color: #ED1C24;
+    border-color: #ED1C24;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-6 {
+    border-radius: 10px;
+    border:  4px solid;
+    background-color: #ED1C24;
+    border-color: #ED1C24;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-7 {
+    border-radius: 10px;
+    border:  4px solid;
+    background-color: #0071C5;
+    border-color: #0071C5;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-8 {
+    border-radius: 10px;
+    border:  4px solid;
+    background-color: #0071C5;
+    border-color: #0071C5;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+#carta-9 {
+    border-radius: 10px;
+    border:  4px solid;
+    background-color: #0071C5;
+    border-color: #0071C5;
+    width: 650px;
+    height: 700px;
+    margin: 145px 0 0 115px;
+}
+
+
+#carta-1:hover, #carta-2:hover, #carta-3:hover, 
+#carta-4:hover, #carta-5:hover, #carta-6:hover, 
+#carta-7:hover, #carta-8:hover, #carta-9:hover {
+    box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.7);
+    /* os dois primeiros valores representam o deslocamento(vertical e/ou horizontal, o terceiro valor é o desfoque da sombra, 
+    valores dentro do () seriam da cor e transparencia. */
+}
+
+
+#copy {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+}
+
+p {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    font-size: 30px;
+    color: white;
+}
+
+#lista1 {
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#conteudo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-top: -120px;
+    margin-left: -90px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 2;
+    color: white;
+}
+
+#lista-1 {
+    list-style: none;
+}
+
+
+#conteudo-rx9070 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-top: -75px;
+    margin-left: -100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 2; 
+    color: white;
+}
+
+#conteudo-a750 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-top: -170px;
+    margin-left: -100px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    line-height: 2;     
+    color: white;  
+}
+
+span {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
